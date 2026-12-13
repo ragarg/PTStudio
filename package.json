@@ -14,8 +14,10 @@
   },
   "dependencies": {
     "@tsraycaster/pt-engine": "1.0.0",
+    "lucide-react": "^1.57.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "zustand": "^5.0.15"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
